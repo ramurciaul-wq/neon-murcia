@@ -1,0 +1,265 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #0e1117;
+    color: #e6e6e6;
+}
+
+/* Top Navigation Bar */
+nav {
+    background-color: #161b22;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 2rem;
+    height: 60px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid #30363d;
+}
+
+.nav-brand {
+    color: #d4af37;
+    font-size: 1.1rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    color: #c9d1d9;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 8px 14px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    color: #000000;
+    background-color: #d4af37;
+}
+
+/* Page Layout */
+header {
+    background: linear-gradient(135deg, #161b22 0%, #0d1117 100%);
+    border-bottom: 2px solid #d4af37;
+    color: #ffffff;
+    text-align: center;
+    padding: 2.5rem 1rem;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    letter-spacing: 3px;
+    color: #d4af37;
+    margin: 0 0 10px 0;
+}
+
+header p {
+    color: #8b949e;
+    font-size: 1rem;
+    margin: 0;
+}
+
+header h4 {
+    font-size: 0.75rem;
+    letter-spacing: 3px;
+    color: #d4af37;
+    margin: 0 0 5px 0;
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+    max-width: 1300px;
+    margin: 2em auto;
+    padding: 0 1.5em;
+    gap: 2em;
+    min-height: 70vh;
+}
+
+section {
+    padding: 2em;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+article {
+    margin-top: 1.5em;
+    padding-top: 1.5em;
+    border-top: 1px solid #eee;
+}
+
+footer {
+    background: #111111;
+    color: #888;
+    text-align: center;
+    padding: 1.5em;
+    margin-top: 2em;
+}
+
+/* Main Section Content */
+section.main-content {
+    flex: 3;
+    background: #161b22;
+    padding: 2em;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    border: 1px solid #d4af37;
+    color: #e6e6e6;
+}
+
+/* Sidebar / Advertisement Section */
+aside.sidebar {
+    flex: 1;
+    background: #161b22;
+    padding: 1.5em;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    border: 1px solid #2d333b;
+    height: fit-content;
+}
+
+.ad-box {
+    background: #21262d;
+    border: 1px dashed #d4af37;
+    padding: 1.5em;
+    border-radius: 8px;
+    text-align: center;
+    margin-bottom: 1.5em;
+}
+
+.ad-box h4 {
+    color: #d4af37;
+    margin-bottom: 0.5em;
+}
+
+.side {
+    color: #d4af37;
+    margin-bottom: 0.5em;
+}
+
+.ad-box p {
+    font-size: 0.9rem;
+    color: #8b949e;
+}
+
+/* Additional Utilities for Profiles / Gallery / Contact */
+.profile-card {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+    background: #21262d;
+    padding: 1.5rem;
+    border-radius: 8px;
+    border: 1px solid #30363d;
+    margin-bottom: 1.5rem;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+.gallery-item {
+    background: #21262d;
+    border: 1px solid #30363d;
+    border-radius: 8px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 1rem;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.contact-form label {
+    color: #d4af37;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    background: #0d1117;
+    border: 1px solid #30363d;
+    color: #e6e6e6;
+    border-radius: 4px;
+}
+
+.contact-form button {
+    background-color: #d4af37;
+    color: #000;
+    font-weight: bold;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: opacity 0.3s ease;
+}
+
+.contact-form button:hover {
+    opacity: 0.85;
+}
+/* Additional Radio and Checkbox Styling */
+.radio-group,
+.checkbox-group {
+    display: flex;
+    gap: 1.5rem;
+    margin-top: 0.3rem;
+}
+
+.radio-group label,
+.checkbox-group label {
+    color: #e6e6e6;
+    font-weight: normal;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+}
+
+.form-group input[type="radio"],
+.form-group input[type="checkbox"] {
+    accent-color: #ffc107;
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+.avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+}
